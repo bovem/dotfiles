@@ -1,7 +1,8 @@
 return {
   {
     "stevearc/conform.nvim",
-    -- event = 'BufWritePre', -- uncomment for format on save
+    event = "BufWritePre", -- load before saving so format_on_save can run
+    cmd = "ConformInfo",
     opts = require "configs.conform",
   },
 
