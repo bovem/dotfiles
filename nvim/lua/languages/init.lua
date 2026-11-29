@@ -12,7 +12,7 @@
 --
 -- To add a language: create lua/languages/<name>.lua and add "<name>" below.
 
-local enabled = { "lua", "web", "go" }
+local enabled = { "lua", "web", "go", "json", "yaml", "bash", "markdown", "docker" }
 
 local M = {
   treesitter = {},

@@ -6,9 +6,9 @@ return {
     opts = require "configs.conform",
   },
 
-  -- These are some examples, uncomment them if you want to see them work!
   {
     "neovim/nvim-lspconfig",
+    dependencies = { "b0o/SchemaStore.nvim" }, -- JSON/YAML schemas for jsonls/yamlls
     config = function()
       require "configs.lspconfig"
     end,
@@ -58,17 +58,4 @@ return {
       { "]h", function() require("harpoon"):list():next() end, desc = "Harpoon: next file" },
     },
   },
-
-  -- test new blink
-  -- { import = "nvchad.blink.lazyspec" },
-
-  -- {
-  -- 	"nvim-treesitter/nvim-treesitter",
-  -- 	opts = {
-  -- 		ensure_installed = {
-  -- 			"vim", "lua", "vimdoc",
-  --      "html", "css"
-  -- 		},
-  -- 	},
-  -- },
 }

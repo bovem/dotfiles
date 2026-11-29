@@ -21,13 +21,6 @@ export VISUAL="nvim"
 export PATH="$HOME/.local/bin:$PATH"   # Hermes Agent and other user tools
 export PATH="$PATH:/Applications/Docker.app/Contents/Resources/bin"
 
-# Ollama
-export OLLAMA_FLASH_ATTENTION=1
-export OLLAMA_KV_CACHE_TYPE=q4_0
-export OLLAMA_KEEP_ALIVE=30m
-export OLLAMA_NUM_PARALLEL=1
-export OLLAMA_CONTEXT_LENGTH=8192
-
 # ---------------------------------------------------------------------------
 # Aliases
 # ---------------------------------------------------------------------------
