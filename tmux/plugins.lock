@@ -1,0 +1,8 @@
+# tmux plugins pinned to known-good commits. ./install.sh installs exactly these.
+# After updating plugins (prefix + U), run ./scripts/tmux-plugins.sh lock and commit.
+tmux-plugins/tpm 99469c4a9b1ccf77fade25842dc7bafbc8ce9946
+christoomey/vim-tmux-navigator 33afa80db65113561dc53fa732b7f5e53d5ecfd0
+tmux-plugins/tmux-cpu bcb110d754ab2417de824c464730c412a3eb2769
+tmux-plugins/tmux-battery 43832651ede43f54dcf0588727c1957fe648d57d
+tmux-plugins/tmux-resurrect cff343cf9e81983d3da0c8562b01616f12e8d548
+tmux-plugins/tmux-continuum 0698e8f4b17d6454c71bf5212895ec055c578da0

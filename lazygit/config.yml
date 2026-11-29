@@ -1,0 +1,18 @@
+# lazygit config: https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md
+# Ayu dark accents, matching Ghostty, tmux and nvim. Opens as a tmux popup (prefix + g).
+gui:
+  border: rounded
+  showIcons: false
+  theme:
+    activeBorderColor: ["#ff8f40", bold]
+    inactiveBorderColor: ["#565b66"]
+    searchingActiveBorderColor: ["#e6b450", bold]
+    optionsTextColor: ["#59c2ff"]
+    selectedLineBgColor: ["#1e232b"]
+    inactiveViewSelectedLineBgColor: ["#161a21"]
+    cherryPickedCommitFgColor: ["#0b0e14"]
+    cherryPickedCommitBgColor: ["#95e6cb"]
+    markedBaseCommitFgColor: ["#0b0e14"]
+    markedBaseCommitBgColor: ["#e6b450"]
+    unstagedChangesColor: ["#f07178"]
+    defaultFgColor: ["#bfbdb6"]

@@ -4,9 +4,10 @@
 font-family = JetBrains Mono
 font-style = Regular
 font-size = 15
+# slightly bolder strokes, crisper on macOS
+font-thicken = true
 
-# Built-in Ayu theme. themes/ayu-dark (tracked here) is a custom variant that
-# matches nvim's ayu_dark; switch with `theme = ayu-dark`.
+# Built-in Ayu theme (matches nvim's ayu_dark, tmux, starship, fzf and lazygit)
 theme = Ayu
 
 # Send Option as Alt so shell/tmux/nvim Alt bindings work (e.g. fzf Alt-C)
@@ -23,3 +24,4 @@ adjust-cell-height = 10%
 macos-titlebar-style = tabs
 
 cursor-style = bar
+mouse-hide-while-typing = true
