@@ -1,0 +1,60 @@
+# Starship prompt — https://starship.rs/config/
+# Ayu dark colours with plain-text labels (no emoji or Nerd Font icons).
+
+"$schema" = "https://starship.rs/config-schema.json"
+
+format = """
+$directory$git_branch$git_state$git_status$golang$nodejs$python$cmd_duration
+$character"""
+add_newline = true
+
+[directory]
+style = "bold #59c2ff"
+truncation_length = 3
+truncate_to_repo = true
+read_only = " [ro]"
+read_only_style = "#f07178"
+
+[git_branch]
+symbol = "git:"
+format = "[$symbol$branch]($style) "
+style = "#ff8f40"
+
+[git_state]
+format = '[\($state( $progress_current/$progress_total)\)]($style) '
+style = "#e6b450"
+
+[git_status]
+format = '([\[$all_status$ahead_behind\]]($style) )'
+style = "#e6b450"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+
+[golang]
+symbol = "go "
+format = "[$symbol${version}]($style) "
+version_format = "${raw}"
+style = "#95e6cb"
+
+[nodejs]
+symbol = "node "
+format = "[$symbol${version}]($style) "
+version_format = "${raw}"
+style = "#aad94c"
+
+[python]
+symbol = "py "
+format = '[$symbol${version}( \($virtualenv\))]($style) '
+version_format = "${raw}"
+style = "#e6b450"
+
+[cmd_duration]
+min_time = 2000
+format = "[took $duration]($style) "
+style = "#686868"
+
+[character]
+success_symbol = "[❯](bold #aad94c)"
+error_symbol = "[❯](bold #f07178)"
+vimcmd_symbol = "[❮](bold #aad94c)"

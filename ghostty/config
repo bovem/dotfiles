@@ -11,3 +11,15 @@ theme = Ayu
 
 # Send Option as Alt so shell/tmux/nvim Alt bindings work (e.g. fzf Alt-C)
 macos-option-as-alt = true
+
+# Layout (Ghostty doesn't allow comments after a value, so they go above it)
+window-padding-x = 8
+window-padding-y = 6
+# spread leftover space evenly instead of leaving it at the bottom-right
+window-padding-balance = true
+# a little more line spacing
+adjust-cell-height = 10%
+# tabs live in the titlebar, so it's one slim strip
+macos-titlebar-style = tabs
+
+cursor-style = bar

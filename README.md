@@ -8,12 +8,13 @@ macOS development environment: Ghostty, zsh (Oh My Zsh), tmux and Neovim (NvChad
 | `zsh/`     | `~/.zshrc`                    |
 | `tmux/`    | `~/.tmux.conf`                |
 | `nvim/`    | `~/.config/nvim/`             |
+| `starship/`| `~/.config/starship.toml`     |
 
 ## Setup
 
 ```sh
 # tools
-brew install neovim tmux fzf fd ripgrep zoxide lazygit \
+brew install neovim tmux fzf fd ripgrep zoxide lazygit starship \
   zsh-autosuggestions zsh-syntax-highlighting
 brew install --cask ghostty font-jetbrains-mono
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
@@ -22,9 +23,10 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 cp zsh/.zshrc ~/.zshrc
 cp tmux/tmux.conf ~/.tmux.conf
 mkdir -p ~/.config && cp -R ghostty nvim ~/.config/
+cp starship/starship.toml ~/.config/starship.toml
 ```
 
-- **tmux**: plugins (tpm, vim-tmux-navigator, resurrect, continuum) install
+- **tmux**: plugins (tpm, vim-tmux-navigator, cpu, battery, resurrect, continuum) install
   themselves on first start; afterwards use `prefix + I` to install, `prefix + U` to update.
   Prefix is `C-Space`.
 - **nvim**: lazy.nvim installs plugins on first launch, and Mason installs the
