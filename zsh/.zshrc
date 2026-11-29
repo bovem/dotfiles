@@ -121,6 +121,13 @@ command -v zoxide >/dev/null && eval "$(zoxide init zsh)"
 # starship prompt, config in ~/.config/starship.toml; a plain fallback without it
 if command -v starship >/dev/null; then
   eval "$(starship init zsh)"
+  # blank line between prompts, but not above the first one (keeps the shell
+  # tight under the tmux bar) or right after `clear`
+  autoload -Uz add-zsh-hook
+  _prompt_gap() { [[ -n $_prompt_gap_on ]] && print; _prompt_gap_on=1 }
+  _prompt_gap_reset() { [[ $1 == clear || $1 == reset ]] && unset _prompt_gap_on }
+  add-zsh-hook precmd _prompt_gap
+  add-zsh-hook preexec _prompt_gap_reset
 else
   autoload -Uz vcs_info add-zsh-hook
   add-zsh-hook precmd vcs_info

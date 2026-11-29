@@ -20,8 +20,8 @@ window-padding-y = 6
 window-padding-balance = true
 # a little more line spacing
 adjust-cell-height = 10%
-# tabs live in the titlebar, so it's one slim strip
-macos-titlebar-style = tabs
+# titlebar blends into the background but keeps the close/minimize/maximize buttons
+macos-titlebar-style = transparent
 
 cursor-style = bar
 mouse-hide-while-typing = true

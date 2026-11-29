@@ -6,7 +6,7 @@
 format = """
 $directory$git_branch$git_state$git_status$golang$nodejs$python$cmd_duration
 $character"""
-add_newline = true
+add_newline = false   # zsh adds the gap between prompts itself (see .zshrc)
 
 [directory]
 style = "bold #59c2ff"
